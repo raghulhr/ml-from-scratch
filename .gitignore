@@ -1,0 +1,21 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ===== Conda / Virtual Environments =====
+env/
+venv/
+.conda/
+.venv/
+
+# ===== PyCharm =====
+.idea/
+
+# ===== VS Code (just in case) =====
+.vscode/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
